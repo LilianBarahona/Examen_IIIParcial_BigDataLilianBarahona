@@ -1,0 +1,89 @@
+Cliente,Producto,Ciudad,Categoria_Cliente,Total_Suma,Precio_Promedio,Cantidad_Compras
+Diana Romero,"Monitor 24""",CiudadA,Premium,7420.85,832.4449999999999,2
+Lucía Torres,Laptop,CiudadA,Regular,7160.9,1432.18,1
+Diana Romero,Laptop,CiudadA,Regular,6602.540000000001,892.5666666666666,3
+Pedro Díaz,Teclado mecánico,CiudadA,Premium,5249.52,1312.38,1
+Carlos Pérez,Teclado mecánico,CiudadA,Premium,4344.35,868.87,1
+Lucía Torres,Teclado mecánico,CiudadA,Premium,3974.2799999999997,662.38,2
+Jorge Sánchez,"Monitor 24""",CiudadA,Premium,3654.55,730.91,1
+Jorge Sánchez,Mouse inalámbrico,CiudadA,Premium,3628.08,1209.36,1
+Lucía Torres,Disco SSD 500GB,CiudadA,Premium,3509.41,1035.83,2
+Pedro Díaz,Memoria USB 32GB,CiudadA,Regular,3477.63,1159.21,1
+Jorge Sánchez,Disco SSD 500GB,CiudadA,Regular,3372.48,843.12,1
+Carlos Pérez,Memoria USB 32GB,CiudadA,Premium,3303.36,1101.12,1
+Carlos Pérez,Teclado mecánico,CiudadA,Regular,2875.44,394.82500000000005,2
+Lucía Torres,Memoria USB 32GB,CiudadA,Regular,2839.5,946.5,1
+Carlos Pérez,Disco SSD 500GB,CiudadA,Premium,2664.63,888.21,1
+Lucía Torres,Audífonos Bluetooth,CiudadA,Premium,1598.56,799.28,1
+Luis Hernández,Impresora,CiudadA,Regular,1587.74,793.87,2
+Luis Hernández,Audífonos Bluetooth,CiudadA,Regular,1375.65,1375.65,1
+Pedro Díaz,Mouse inalámbrico,CiudadA,Premium,1343.28,1343.28,1
+María López,Audífonos Bluetooth,CiudadA,Regular,1089.11,1089.11,1
+Ana Gómez,Teclado mecánico,CiudadA,Regular,1019.85,339.95,1
+Jorge Sánchez,Impresora,CiudadA,Premium,877.08,292.36,1
+María López,"Monitor 24""",CiudadA,Premium,862.02,431.01,1
+Jorge Sánchez,Laptop,CiudadA,Regular,786.41,786.41,1
+Carlos Pérez,Mouse inalámbrico,CiudadA,Regular,651.78,217.26,1
+Lucía Torres,Audífonos Bluetooth,CiudadA,Regular,621.21,621.21,1
+Luis Hernández,Laptop,CiudadA,Premium,556.1,111.22,1
+Pedro Díaz,"Monitor 24""",CiudadA,Premium,421.6,421.6,1
+Jorge Sánchez,Laptop,CiudadA,Premium,363.09,363.09,1
+Luis Hernández,Mouse inalámbrico,CiudadA,Regular,246.35,246.35,1
+Pedro Díaz,Disco SSD 500GB,CiudadA,Regular,237.72,237.72,1
+Luis Hernández,Mouse inalámbrico,CiudadA,Premium,184.14,61.38,1
+Diana Romero,"Monitor 24""",CiudadA,Regular,66.48,22.16,1
+Carlos Pérez,"Monitor 24""",CiudadB,Regular,5922.96,1480.74,1
+Jorge Sánchez,"Monitor 24""",CiudadB,Premium,5748.32,1437.08,1
+Diana Romero,Disco SSD 500GB,CiudadB,Regular,5436.58,1009.5233333333332,3
+Jorge Sánchez,Laptop,CiudadB,Regular,5065.16,1266.29,1
+Carlos Pérez,Impresora,CiudadB,Premium,4862.08,1215.52,1
+Diana Romero,Impresora,CiudadB,Premium,3689.36,922.34,1
+Diana Romero,Mouse inalámbrico,CiudadB,Regular,3002.07,1000.69,1
+Diana Romero,Laptop,CiudadB,Regular,2954.92,738.73,1
+Ana Gómez,Teclado mecánico,CiudadB,Regular,2897.55,965.85,1
+Carlos Pérez,Teclado mecánico,CiudadB,Regular,2543.91,847.97,1
+María López,Memoria USB 32GB,CiudadB,Premium,2504.67,834.89,1
+Luis Hernández,Teclado mecánico,CiudadB,Premium,2153.97,717.99,1
+Jorge Sánchez,Disco SSD 500GB,CiudadB,Premium,2088.12,696.04,1
+Lucía Torres,Mouse inalámbrico,CiudadB,Regular,1928.0,482.0,1
+Lucía Torres,Mouse inalámbrico,CiudadB,Premium,1798.89,599.63,1
+Luis Hernández,Laptop,CiudadB,Premium,1780.24,445.06,1
+Jorge Sánchez,Impresora,CiudadB,Regular,1743.71,871.855,2
+María López,"Monitor 24""",CiudadB,Premium,1709.16,427.29,1
+Diana Romero,Audífonos Bluetooth,CiudadB,Regular,1551.0,775.5,1
+Lucía Torres,Laptop,CiudadB,Premium,1326.51,1326.51,1
+Carlos Pérez,Laptop,CiudadB,Regular,1290.99,1290.99,1
+María López,Impresora,CiudadB,Premium,1264.83,1264.83,1
+Ana Gómez,Laptop,CiudadB,Premium,1224.24,1224.24,1
+Diana Romero,"Monitor 24""",CiudadB,Premium,1210.07,1210.07,1
+Diana Romero,Teclado mecánico,CiudadB,Regular,1175.4,391.8,1
+María López,Mouse inalámbrico,CiudadB,Premium,1141.44,285.36,1
+Luis Hernández,Mouse inalámbrico,CiudadB,Regular,949.52,949.52,1
+Diana Romero,Teclado mecánico,CiudadB,Premium,880.79,880.79,1
+Pedro Díaz,Mouse inalámbrico,CiudadB,Premium,708.31,708.31,1
+Carlos Pérez,Mouse inalámbrico,CiudadB,Premium,698.28,698.28,1
+Diana Romero,Impresora,CiudadB,Regular,599.79,599.79,1
+Carlos Pérez,Laptop,CiudadB,Premium,457.93,457.93,1
+María López,Audífonos Bluetooth,CiudadB,Premium,420.1,420.1,1
+Ana Gómez,Memoria USB 32GB,CiudadB,Regular,329.08,164.54,1
+Luis Hernández,Laptop,CiudadB,Regular,324.0,108.0,1
+Lucía Torres,Disco SSD 500GB,CiudadB,Premium,184.44,61.48,1
+Jorge Sánchez,Memoria USB 32GB,CiudadB,Regular,140.0,70.0,1
+Luis Hernández,Memoria USB 32GB,CiudadC,Regular,6978.05,1395.61,1
+Pedro Díaz,Audífonos Bluetooth,CiudadC,Regular,5271.52,1317.88,1
+Diana Romero,Audífonos Bluetooth,CiudadC,Regular,4762.88,734.235,2
+Carlos Pérez,Audífonos Bluetooth,CiudadC,Regular,3344.56,836.14,1
+Diana Romero,"Monitor 24""",CiudadC,Regular,3285.09,1095.03,1
+Lucía Torres,Disco SSD 500GB,CiudadC,Regular,3040.92,760.23,1
+Carlos Pérez,Disco SSD 500GB,CiudadC,Regular,3012.56,753.14,1
+Ana Gómez,"Monitor 24""",CiudadC,Regular,2765.16,921.72,1
+Ana Gómez,Mouse inalámbrico,CiudadC,Regular,2635.44,1317.72,1
+Diana Romero,Disco SSD 500GB,CiudadC,Regular,2353.64,588.41,1
+Ana Gómez,Memoria USB 32GB,CiudadC,Regular,2189.37,364.895,2
+Luis Hernández,Teclado mecánico,CiudadC,Regular,1547.24,386.81,1
+Diana Romero,Mouse inalámbrico,CiudadC,Regular,1470.24,490.08,1
+Carlos Pérez,"Monitor 24""",CiudadC,Regular,1249.22,624.61,1
+Diana Romero,Impresora,CiudadC,Regular,1242.7,248.54,1
+María López,Mouse inalámbrico,CiudadC,Regular,1009.74,336.58,1
+Lucía Torres,Teclado mecánico,CiudadC,Regular,146.36,36.59,1
+Lucía Torres,Impresora,CiudadC,Regular,132.52,132.52,1
